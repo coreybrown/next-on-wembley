@@ -23,7 +23,7 @@
     "seed": "tsx prisma/seed.ts"
   },
   "overrides": {
-    "postcss": "^8.5.15"
+    "postcss": "^8.5.26"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.97.1",
